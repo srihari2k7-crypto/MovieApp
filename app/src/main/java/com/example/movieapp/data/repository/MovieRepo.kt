@@ -1,4 +1,7 @@
-package com.example.movieapp
+package com.example.movieapp.data.repository
+
+import com.example.movieapp.data.model.ApiResponse
+import com.example.movieapp.data.remote.RetrofitInstance
 
 class MovieRepo {
     suspend fun fetchUpcomingMovie() : ApiResponse

@@ -1,4 +1,4 @@
-package com.example.movieapp
+package com.example.movieapp.data.remote
 
 import kotlinx.serialization.json.Json
 import retrofit2.Retrofit

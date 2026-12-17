@@ -1,6 +1,9 @@
-package com.example.movieapp
+package com.example.movieapp.ui
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.movieapp.data.model.Movie
+import com.example.movieapp.data.repository.MovieRepo
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
